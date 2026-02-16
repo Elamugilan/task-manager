@@ -1,2 +1,3 @@
 Task Management System Configuration
 Notification feature enabled
+Deadline feature enabled
